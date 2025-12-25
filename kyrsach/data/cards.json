@@ -1,0 +1,147 @@
+{
+  "cards": [
+    {
+      "id": "CS1_042",
+      "name": "Золотоземный пехотинец",
+      "type": "minion",
+      "cost": 1,
+      "attack": 1,
+      "health": 2,
+      "rarity": "free",
+      "tribe": "none",
+      "keywords": ["taunt"],
+      "text": "<b>Провокация</b>",
+      "art": "goldshire_footman.png"
+    },
+    {
+      "id": "CS2_141",
+      "name": "Колючий паук-механик",
+      "type": "minion",
+      "cost": 3,
+      "attack": 2,
+      "health": 3,
+      "rarity": "common",
+      "tribe": "mech",
+      "keywords": ["deathrattle"],
+      "text": "<b>Предсмертный хрип:</b> нанесите 2 урона случайному врагу.",
+      "art": "mech_bear_cat.png"
+    },
+    {
+      "id": "CS2_031",
+      "name": "Стрела льда",
+      "type": "spell",
+      "cost": 1,
+      "rarity": "free",
+      "text": "Нанесите 2 урона персонажу и <b>Замораживает</b> его.",
+      "effects": [
+        {
+          "type": "damage",
+          "target": "any",
+          "amount": 2
+        },
+        {
+          "type": "freeze",
+          "target": "damage_target"
+        }
+      ],
+      "art": "ice_lance.png"
+    },
+    {
+      "id": "CS2_120",
+      "name": "Речной кроколиск",
+      "type": "minion",
+      "cost": 2,
+      "attack": 2,
+      "health": 3,
+      "rarity": "free",
+      "tribe": "beast",
+      "keywords": [],
+      "text": "",
+      "art": "river_crocolisk.png"
+    },
+    {
+      "id": "CS2_189",
+      "name": "Огненный элементаль",
+      "type": "minion",
+      "cost": 6,
+      "attack": 6,
+      "health": 5,
+      "rarity": "common",
+      "tribe": "elemental",
+      "keywords": ["battlecry"],
+      "text": "<b>Боевой клич:</b> нанесите 3 урона.",
+      "art": "fire_elemental.png"
+    },
+    {
+      "id": "EX1_015",
+      "name": "Новичок инженер",
+      "type": "minion",
+      "cost": 2,
+      "attack": 1,
+      "health": 1,
+      "rarity": "free",
+      "tribe": "none",
+      "keywords": ["battlecry"],
+      "text": "<b>Боевой клич:</b> возьмите карту.",
+      "art": "novice_engineer.png"
+    },
+    {
+      "id": "CS2_029",
+      "name": "Огненный шар",
+      "type": "spell",
+      "cost": 4,
+      "rarity": "free",
+      "text": "Нанесите 6 урона.",
+      "effects": [
+        {
+          "type": "damage",
+          "target": "any",
+          "amount": 6
+        }
+      ],
+      "art": "fireball.png"
+    },
+    {
+      "id": "CS2_222",
+      "name": "Командир штормграда",
+      "type": "minion",
+      "cost": 7,
+      "attack": 6,
+      "health": 6,
+      "rarity": "common",
+      "tribe": "none",
+      "keywords": ["charge"],
+      "text": "<b>Заряд</b>",
+      "art": "stormwind_champion.png"
+    },
+    {
+      "id": "CS2_105",
+      "name": "Героический удар",
+      "type": "spell",
+      "cost": 2,
+      "rarity": "free",
+      "text": "Нанесите 4 урона.",
+      "effects": [
+        {
+          "type": "damage",
+          "target": "any",
+          "amount": 4
+        }
+      ],
+      "art": "heroic_strike.png"
+    },
+    {
+      "id": "CS2_118",
+      "name": "Боевой вепрь",
+      "type": "minion",
+      "cost": 1,
+      "attack": 1,
+      "health": 1,
+      "rarity": "free",
+      "tribe": "beast",
+      "keywords": ["charge"],
+      "text": "<b>Заряд</b>",
+      "art": "magma_rager.png"
+    }
+  ]
+}
